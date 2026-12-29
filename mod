@@ -338,7 +338,7 @@ local startButton = make("TextButton", {
     AutoButtonColor = false,
     Font = Enum.Font.GothamBlack,
     Text = "✦   INICIAR SOUSA MODS   ✦",
-    TextColor3 = Color3.fromRGB(255, 250, 238),
+    TextColor3 = Color3.fromRGB(255, 255, 255),
     TextSize = 13,
     ZIndex = 6,
 }, panel)
